@@ -1,7 +1,9 @@
 from pathlib import Path
 
 
-EXCUSE = "I’m sorry I missed the deadline; my hallucinated config file passed review, deployed itself, and is now requesting vacation days."
+EXCUSE_SETUP = "I’m sorry I missed the deadline; my hallucinated config file passed review, "
+EXCUSE_PUNCH = "deployed itself, and is now requesting vacation days."
+EXCUSE = EXCUSE_SETUP + EXCUSE_PUNCH
 
 
 def main() -> None:
